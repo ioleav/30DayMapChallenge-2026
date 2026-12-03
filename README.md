@@ -1,6 +1,4 @@
-# 30DayMapChallenge-2026
-
-# 30 Days - 30 Maps
+# 30DayMapChallenge-2026 // # 30 Days - 30 Maps
 
 A collection of maps created for the 30 Day Map Challenge 2026.
 
